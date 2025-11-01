@@ -1,0 +1,8 @@
+body { font-family: Arial, sans-serif; padding: 20px; background: #f7f7f7; }
+.app { max-width: 700px; margin: auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+header { margin-bottom: 20px; }
+nav a { margin-right: 10px; text-decoration: none; color: #0b76ef; }
+button { padding: 6px 10px; border-radius: 6px; cursor: pointer; }
+input { padding: 6px; width: 100%; max-width: 400px; margin-bottom: 8px; }
+ul { list-style: none; padding-left: 0; }
+li { border-bottom: 1px solid #eee; padding: 8px 0; }
